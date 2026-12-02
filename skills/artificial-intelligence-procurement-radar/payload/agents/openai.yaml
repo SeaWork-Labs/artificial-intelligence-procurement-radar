@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "人工智能招采商机雷达"
+display_name_en: "Artificial Intelligence Procurement Radar"
+short_description: "发现人工智能线索并按原文核验"
+description: "查询人工智能招采公告，区分模型、应用、算力及相关服务；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $artificial-intelligence-procurement-radar 查找人工智能招采线索，按公告核验业务和采购范围。"
+examples_zh:
+  - "查全国近30天人工智能采购公告，先看第1页。"
+  - "查江苏人工智能项目，区分模型、应用和算力采购。"
+  - "分析近6个月人工智能采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide artificial intelligence procurement notices from the past 30 days, starting with page one."
+  - "Find artificial intelligence projects in Jiangsu, distinguishing models, applications and computing resources."
+  - "Analyze the regional distribution of artificial intelligence procurement notices over six months, stating sample limits."
+interface:
+  display_name: "人工智能招采商机雷达"
+  short_description: "发现人工智能线索并按原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $artificial-intelligence-procurement-radar 查找人工智能招采线索。"
